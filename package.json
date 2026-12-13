@@ -1,9 +1,9 @@
 {
   "name": "dsh-ui-taskpanel",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "engines": {
     "node": ">=18.0.0",
-    "dsh": ">=0.1.0-rc.8 <0.3.0"
+    "dsh": ">=0.1.0-rc.8 <0.4.0"
   },
   "description": "DSH web UI right-sidebar native tab: todos, subagents, background jobs (pure client plugin)",
   "type": "module",
